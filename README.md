@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Mutlu 👋
 
-<!--
-**mutluhocaoglu/mutluhocaoglu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend-focused Fullstack Developer (Node.js + React + Oracle)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+💼 3+ years experience in software development
+⚡ Backend-focused (Node.js, Express, Oracle PL/SQL)
+📱 Also building mobile apps with React Native (Expo)
+🏦 Worked on digital wallet & payment systems
+🛠️ Tech Stack
+Backend: Node.js, Express.js
+Frontend: React, React Native
+Database: Oracle (PL/SQL), SQL
+Tools: Git, Postman
+📌 Featured Projects
+📄 PDF Scanner App (React Native + Expo)
+🧰 Dev Tools (Next.js)
+📫 Contact
+LinkedIn: https://www.linkedin.com/in/mutlu-hocaoglu/
+Email: mutluhocaoglu1993@gmail.com
